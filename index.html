@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Midi · Plan de entrenamiento</title>
+<meta name="description" content="Plan de entrenamiento de Midi, Blue Heeler: seguimiento diario, protocolos, obediencia y trucos.">
+<meta name="theme-color" content="#14232F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314232F'/%3E%3Cg fill='%23D9833F'%3E%3Cellipse cx='32' cy='40' rx='11' ry='9'/%3E%3Ccircle cx='19' cy='27' r='5'/%3E%3Ccircle cx='27' cy='19' r='5'/%3E%3Ccircle cx='37' cy='19' r='5'/%3E%3Ccircle cx='45' cy='27' r='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow">Plan de entrenamiento · Blue Heeler · desde los 6 meses</p>
+      <h1>Midi<span>.</span></h1>
+      <p class="lead">De cachorra intensa a perra tranquila, obediente y con trucos. Hay un plan diario, protocolos para cada situación y seguimiento de cómo va avanzando.</p>
+      <div class="hero-stats" id="heroStats"></div>
+    </div>
+    <figure class="hero-pic">
+      <img src="assets/midi.jpg" alt="Midi" onerror="this.parentNode.classList.add('nopic');this.remove()">
+      <span class="pic-ph" aria-hidden="true">M</span>
+    </figure>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Secciones">
+  <a href="#hoy">Hoy</a>
+  <a href="#calendario">Seguimiento</a>
+  <a href="#protocolos">Si pasa…</a>
+  <a href="#plan">Plan 4 semanas</a>
+  <a href="#ejercicios">Ejercicios</a>
+  <a href="#obediencia">Obediencia</a>
+  <a href="#pro">Frisbee y trucos</a>
+  <a href="#reglas">Reglas de la casa</a>
+</nav>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <div>
+    <strong>Midi</strong> · plan v1 · el progreso se guarda en este navegador.
+  </div>
+  <div class="foot-actions">
+    <button class="btn ghost sm" id="btnExport">Descargar respaldo</button>
+    <label class="btn ghost sm">Restaurar respaldo<input type="file" id="fileImport" accept="application/json" hidden></label>
+    <button class="btn ghost sm" id="btnStart">Cambiar fecha de inicio</button>
+  </div>
+  <p class="disclaimer">Esta guía no reemplaza la evaluación de un veterinario ni de un educador canino profesional, sobre todo si hay mordidas a personas.</p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
